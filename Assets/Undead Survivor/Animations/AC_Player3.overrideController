@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AC_Player3
+  m_Controller: {fileID: 9100000, guid: c4d5e36c3e6171648abfeac499aa3763, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: f9a5ea297f24990419d70f424f9f4d05, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 955a024528e57454fbd51ac725a2e325, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 06c5fb9c41ea4084a8e583099fc18e7b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3360c730f364c784a991da14f977def5, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a5a56c22c9837c549a4e000f2817e9ae, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8465cba2bb183754796070ddfe254eae, type: 2}
